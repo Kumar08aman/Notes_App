@@ -89,5 +89,3 @@ No database is used.
 Notes are stored locally in JSON format.
 IDs are generated using timestamps.
 
-## SCREENSHOT
-![alt text](image.png)
